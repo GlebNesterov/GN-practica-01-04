@@ -122,10 +122,10 @@ systemctl status apache2
 ### 4.2 Crear la clave privada y el certificado autofirmado
 
 ```bash
-sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
-  -keyout /etc/ssl/private/apache-selfsigned.key \
-  -out /etc/ssl/certs/apache-selfsigned.crt \
-  -subj "/C=ES/ST=Cantabria/L=Torrelavega/O=IES Ejemplo/OU=Informatica/CN=practica-https.test/emailAddress=admin@example.com" \
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 \\
+  -keyout /etc/ssl/private/apache-selfsigned.key \\
+  -out /etc/ssl/certs/apache-selfsigned.crt \\
+  -subj "/C=ES/ST=Cantabria/L=Torrelavega/O=IES Ejemplo/OU=Informatica/CN=practica-https.test/emailAddress=admin@example.com" \\
   -addext "subjectAltName=DNS:practica-https.test,IP:100.49.206.155"
 ```
 
